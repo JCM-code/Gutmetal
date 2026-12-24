@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#071D19"/>
+      <stop offset=".58" stop-color="#153A32"/>
+      <stop offset="1" stop-color="#091B18"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#E9EEE9"/>
+      <stop offset=".32" stop-color="#929B96"/>
+      <stop offset=".65" stop-color="#D2D7D1"/>
+      <stop offset="1" stop-color="#737D77"/>
+    </linearGradient>
+    <linearGradient id="coil-side" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#5D6862"/>
+      <stop offset=".48" stop-color="#CAD0CA"/>
+      <stop offset="1" stop-color="#59635E"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#243D36"/>
+      <stop offset="1" stop-color="#0B1C18"/>
+    </linearGradient>
+    <pattern id="ribbing" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 0V12" stroke="#1B2823" stroke-opacity=".3" stroke-width="2"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+  <path fill="url(#night)" d="M0 0h1600v900H0z"/>
+  <path fill="#102A24" d="M0 0h1600v385H0z"/>
+  <path stroke="#789087" stroke-opacity=".22" stroke-width="10" d="m520 0 375 330M880 0 590 330m720-330L950 330M380 0l510 330m580-330-680 330"/>
+  <path stroke="#A7B3AC" stroke-opacity=".18" stroke-width="4" d="M0 87h1600M0 221h1600M0 333h1600M0 361h1600"/>
+  <path stroke="#A7B3AC" stroke-opacity=".16" stroke-width="3" d="M220 0v357m210-357v357m210-357v357m210-357v357m210-357v357m210-357v357m210-357v357"/>
+  <path fill="#213B33" d="M0 360h1600v250H0z"/>
+  <path stroke="#7D8B83" stroke-opacity=".36" stroke-width="12" d="M90 360v350m168 0V360m1162 0v350m88-350v350"/>
+  <path stroke="#0A1714" stroke-width="26" d="M0 369h1600"/>
+  <path fill="#B5BDB7" fill-opacity=".08" d="M88 384h132v284H88zm169 0h113v284H257zm1163 0h89v284h-89zm112 0h79v284h-79z"/>
+  <path fill="url(#floor)" d="M0 636h1600v264H0z"/>
+  <path stroke="#96A29B" stroke-opacity=".2" stroke-width="3" d="m0 804 1600-101M0 862l1600-101M300 900l300-264m70 264 260-264m170 264 185-264"/>
+  <ellipse cx="1134" cy="762" fill="#000" fill-opacity=".48" rx="386" ry="76" filter="url(#shadow)"/>
+  <g transform="translate(1135 535)">
+    <path fill="#65716B" d="M-252-88h504v254h-504z"/>
+    <path fill="url(#coil-side)" d="M-252-88h504v254h-504z"/>
+    <path fill="url(#ribbing)" d="M-252-88h504v254h-504z"/>
+    <ellipse fill="#68736D" cx="0" cy="-88" rx="252" ry="128"/>
+    <ellipse fill="url(#steel)" cx="0" cy="-103" rx="226" ry="114"/>
+    <ellipse fill="#40514A" cx="0" cy="-105" rx="91" ry="47"/>
+    <ellipse stroke="#E9EEE9" stroke-opacity=".68" stroke-width="10" cx="0" cy="-105" rx="201" ry="101"/>
+    <ellipse stroke="#738079" stroke-width="8" cx="0" cy="-105" rx="177" ry="88"/>
+    <ellipse stroke="#E4E8E3" stroke-opacity=".58" stroke-width="7" cx="0" cy="-105" rx="151" ry="76"/>
+    <ellipse stroke="#69756E" stroke-width="7" cx="0" cy="-105" rx="126" ry="63"/>
+    <ellipse stroke="#DDE2DC" stroke-opacity=".5" stroke-width="6" cx="0" cy="-105" rx="107" ry="54"/>
+    <ellipse stroke="#15251F" stroke-opacity=".8" stroke-width="12" cx="0" cy="-105" rx="91" ry="47"/>
+    <path fill="#283B34" d="M-55-104h110v79H-55z"/>
+    <ellipse fill="#192D26" cx="0" cy="-104" rx="55" ry="28"/>
+    <path fill="#3D4B44" d="M-254 166h508v40h-508z"/>
+    <ellipse fill="#8C9690" cx="0" cy="206" rx="254" ry="51"/>
+    <ellipse fill="#384740" cx="0" cy="206" rx="173" ry="33"/>
+  </g>
+  <g transform="translate(1450 600) scale(.58)">
+    <path fill="url(#coil-side)" d="M-252-88h504v254h-504z"/>
+    <path fill="url(#ribbing)" d="M-252-88h504v254h-504z"/>
+    <ellipse fill="#6B7670" cx="0" cy="-88" rx="252" ry="128"/>
+    <ellipse fill="url(#steel)" cx="0" cy="-103" rx="226" ry="114"/>
+    <ellipse fill="#40514A" cx="0" cy="-105" rx="91" ry="47"/>
+    <ellipse stroke="#E9EEE9" stroke-opacity=".7" stroke-width="10" cx="0" cy="-105" rx="201" ry="101"/>
+    <ellipse stroke="#738079" stroke-width="8" cx="0" cy="-105" rx="166" ry="83"/>
+    <ellipse stroke="#DDE2DC" stroke-opacity=".55" stroke-width="7" cx="0" cy="-105" rx="128" ry="65"/>
+    <ellipse stroke="#15251F" stroke-opacity=".8" stroke-width="12" cx="0" cy="-105" rx="91" ry="47"/>
+  </g>
+  <g opacity=".8">
+    <path fill="#46544D" d="M773 549h104v87H773z"/>
+    <path fill="#839088" d="M794 519h62v30h-62z"/>
+    <path stroke="#C2CBC4" stroke-opacity=".5" stroke-width="7" d="M802 548v72m46-72v72"/>
+    <path fill="#C5CCC5" d="m774 524 20-40h62l18 40z"/>
+    <path fill="#152820" d="M778 623h93v19h-93z"/>
+  </g>
+  <path fill="#061613" fill-opacity=".44" d="M0 0h870v900H0z"/>
+  <path fill="url(#night)" fill-opacity=".25" d="M0 0h1600v900H0z"/>
+  <path stroke="#4FC49C" stroke-opacity=".3" stroke-width="2" d="M71 717h510"/>
+  <path fill="#58D2A8" d="m72 694 18 0-12 23H60z"/>
+</svg>
