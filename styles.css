@@ -175,6 +175,8 @@ img { max-width: 100%; }
 .group-banner p { margin: 12px 0 0; color: var(--muted); }
 
 .page-banner { position: relative; overflow: hidden; padding-block: 72px; background: linear-gradient(110deg, #092d25, #0d5a45); color: #fff; }
+.page-banner-productos { background: #092d25 url("Img/productos.webp") center / cover no-repeat; }
+.page-banner-productos::before { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(4, 25, 20, .92) 0%, rgba(5, 33, 27, .78) 41%, rgba(6, 32, 27, .32) 77%, rgba(6, 32, 27, .18) 100%); content: ""; }
 .page-banner-transform { background: #0a2b23 url("Img/Oxicorte.webp") center 48% / cover no-repeat; }
 .page-banner-transform::before { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(4, 25, 20, .97) 0%, rgba(5, 33, 27, .88) 41%, rgba(6, 32, 27, .35) 77%, rgba(6, 32, 27, .12) 100%); content: ""; }
 .page-banner::after { position: absolute; right: 5%; bottom: -180px; width: 450px; height: 450px; border: 1px solid rgba(255,255,255,.13); border-radius: 50%; box-shadow: 0 0 0 34px rgba(255,255,255,.035), 0 0 0 68px rgba(255,255,255,.03); content: ""; }
