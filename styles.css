@@ -289,7 +289,7 @@ img { max-width: 100%; }
 .site-footer { background: #08271f; color: #fff; }
 .footer-main { display: grid; grid-template-columns: 1.15fr 1.2fr .7fr .9fr 1fr; gap: 34px; padding-block: 48px; }
 .brand-footer { align-self: start; }
-.brand-footer .brand-logo { width: 144px; }
+.brand-footer .brand-logo { width: 115.2px; }
 .footer-main > p { margin: 0; color: #d2e0d9; font-size: 14px; }
 .footer-nav, .footer-legal, .footer-contact { display: grid; align-content: start; gap: 8px; }
 .footer-nav a, .footer-legal a, .footer-contact a { color: #edf5f1; font-size: 13px; text-decoration: none; }
