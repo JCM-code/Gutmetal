@@ -177,6 +177,8 @@ img { max-width: 100%; }
 .page-banner { position: relative; overflow: hidden; padding-block: 72px; background: linear-gradient(110deg, #092d25, #0d5a45); color: #fff; }
 .page-banner-productos { background: #092d25 url("Img/productos.webp") center / cover no-repeat; }
 .page-banner-productos::before { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(4, 25, 20, .92) 0%, rgba(5, 33, 27, .78) 41%, rgba(6, 32, 27, .32) 77%, rgba(6, 32, 27, .18) 100%); content: ""; }
+.page-banner-contact { background: #092d25 url("Img/contacto.webp") center / cover no-repeat; }
+.page-banner-contact::before { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(4, 25, 20, .92) 0%, rgba(5, 33, 27, .78) 41%, rgba(6, 32, 27, .32) 77%, rgba(6, 32, 27, .18) 100%); content: ""; }
 .page-banner-sectores { background: #092d25 url("Img/sectores.webp") center / cover no-repeat; }
 .page-banner-sectores::before { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(4, 25, 20, .92) 0%, rgba(5, 33, 27, .78) 41%, rgba(6, 32, 27, .32) 77%, rgba(6, 32, 27, .18) 100%); content: ""; }
 .page-banner-empresa { background: #092d25 url("Img/empresa.webp") center / cover no-repeat; }
